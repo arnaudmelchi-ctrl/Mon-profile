@@ -57,3 +57,16 @@ footer {
     text-decoration: none;
     font-weight: bold;
 }
+
+
+.profile-pic {
+    width: 150px;    /* Ou la taille que tu as définie */
+    height: 150px;   /* Doit être identique à la largeur pour un cercle parfait */
+    border-radius: 50%;
+    
+    /* C'est la ligne magique qui règle la déformation */
+    object-fit: cover; 
+    
+    /* Optionnel : centre l'image si elle n'est pas carrée à la base */
+    object-position: center; 
+}
